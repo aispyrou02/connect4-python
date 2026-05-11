@@ -12,7 +12,6 @@ A lightweight local two-player **Connect 4** desktop game built with **Python** 
 - [▶️ How to Run](#️-how-to-run)
 - [🎮 How to Play](#-how-to-play)
 - [🧩 Game Rules](#-game-rules)
-- [🏆 Win Detection](#-win-detection)
 - [🔄 Example Gameplay Flow](#-example-gameplay-flow)
 - [👤 Author](#-author)
 - [📄 License](#-license)
@@ -61,12 +60,12 @@ Tkinter is included with most standard Python installations, so no extra package
 ```text
 connect4-python/
 │
-├── connect4.py      # Main game file
-├── README.md        # Project documentation
-├── LICENSE          # License file
-├── .gitignore       # Git ignored files
-└── screenshots/     # Project screenshots
-    └── connect4-game.png
+├── connect4.py     
+├── README.md       
+├── LICENSE         
+├── .gitignore       
+└── screenshots/    
+    └── c4.png
 ```
 
 ---
@@ -166,29 +165,6 @@ or:
   🟡
 🟡
 ```
-
----
-
-## 🏆 Win Detection
-
-After every move, the game checks whether the current player has connected four pieces.
-
-The game checks four directions:
-
-```python
-directions = [
-    (0, 1),    # Horizontal
-    (1, 0),    # Vertical
-    (1, 1),    # Diagonal down-right
-    (1, -1)    # Diagonal down-left
-]
-```
-
-For each direction, the game counts matching pieces in both opposite directions.
-
-For example, for a horizontal check, the program checks both left and right from the latest move.
-
-If the total number of connected pieces is at least four, the current player wins.
 
 ---
 
