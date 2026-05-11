@@ -73,23 +73,7 @@ connect4-python/
 
 ## 📸 Screenshots
 
-Add your screenshots inside the `screenshots` folder.
-
-Recommended image path:
-
-```text
-screenshots/c4.png
-```
-
-Then display it in the README like this:
-
-```markdown
-![Connect 4 Game Screenshot](screenshots/connect4-game.png)
-```
-
-Example:
-
-![Connect 4 Game Screenshot](screenshots/connect4-game.png)
+![Connect 4 Game Screenshot](screenshots/c4.png)
 
 ---
 
