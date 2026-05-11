@@ -2,10 +2,31 @@
 
 A lightweight local two-player **Connect 4** desktop game built with **Python** and **Tkinter**.
 
-![Python](https://img.shields.io/badge/Python-3.x-blue)
-![Tkinter](https://img.shields.io/badge/GUI-Tkinter-green)
-![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-yellow)
+## 📚 Table of Contents
+
+- [📌 About](#-about)
+- [🧾 Repository Description](#-repository-description)
+- [✨ Features](#-features)
+- [🛠️ Technologies Used](#️-technologies-used)
+- [📁 Project Structure](#-project-structure)
+- [📸 Screenshots](#-screenshots)
+- [🚀 Getting Started](#-getting-started)
+- [✅ Prerequisites](#-prerequisites)
+- [📥 Installation](#-installation)
+- [▶️ How to Run](#️-how-to-run)
+- [🎮 How to Play](#-how-to-play)
+- [🧩 Game Rules](#-game-rules)
+- [🧠 Implementation Details](#-implementation-details)
+- [🏆 Win Detection](#-win-detection)
+- [🤝 Draw Detection](#-draw-detection)
+- [🧱 Code Overview](#-code-overview)
+- [🔄 Example Gameplay Flow](#-example-gameplay-flow)
+- [🌱 Possible Future Improvements](#-possible-future-improvements)
+- [📚 What I Learned](#-what-i-learned)
+- [🏷️ Suggested GitHub Topics](#️-suggested-github-topics)
+- [💼 Portfolio Description](#-portfolio-description)
+- [👤 Author](#-author)
+- [📄 License](#-license)
 
 ---
 
